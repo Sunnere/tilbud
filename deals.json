@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-28T02:43:41Z",
+ "updated": "2026-11-28T13:02:22Z",
  "deals": [
+  {
+   "brand": "iRobot",
+   "title": "Black Week-tilbud på Roomba og Combo-modeller",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_b9zxb5arpr4qujfkttzn/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:IROBOT%20NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Black%20Week%20p%C3%A5%20Roomba/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/b9zxb5arpr4qujfkttzn.jpg",
+   "url": "https://on.irobot.no/t/t?a=2055097048&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-11-28T11:15:28.443Z"
+  },
   {
    "brand": "Fabel",
    "title": "85 % rabatt på Familie, Duo og Standard i 2 måneder, fra 30 kr/mnd med kode kupp85, gyldig t.o.m. 30. november 2026",
@@ -108,15 +117,6 @@
    "url": "https://in.curli.no/t/t?a=2031658456&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-11-25T11:17:07.720Z"
-  },
-  {
-   "brand": "Björn Borg",
-   "title": "Opptil 40 % rabatt på store deler av sortimentet",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_scirefsdw8m0ojvutwhd/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOST1/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2090%2525%20p%C3%A5%20Kost1/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/scirefsdw8m0ojvutwhd.jpg",
-   "url": "https://to.bjornborg.com/t/t?a=1887444812&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-24T11:18:40.915Z"
   },
   {
    "brand": "Dyson",
