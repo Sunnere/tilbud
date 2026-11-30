@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-30T03:27:55Z",
+ "updated": "2026-11-30T15:31:27Z",
  "deals": [
+  {
+   "brand": "Lysterapi.no",
+   "title": "40 % på alt, opptil 50 % ved kjøp av 3 eller flere - Black Week",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2050%20%2525%20Black%20Week/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/kxpddyftv6wlzrbqessc.jpg",
+   "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-11-30T11:18:01.949Z"
+  },
+  {
+   "brand": "iRobot",
+   "title": "Opptil 46% på utvalgte Roomba-roboter, siste dag",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_fjrhkruyhdkq3nk6mwf5/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:IROBOT%20NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2046%2525%20p%C3%A5%20Roomba/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/fjrhkruyhdkq3nk6mwf5.jpg",
+   "url": "https://on.irobot.no/t/t?a=2055097048&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-11-30T11:18:01.949Z"
+  },
   {
    "brand": "Fabel",
    "title": "85 % rabatt på Familie, Duo og Standard i 2 måneder, fra 30 kr/mnd. Kode: kupp85. T.o.m. 30. november. Fornyes til ordinær pris etterpå.",
@@ -54,15 +72,6 @@
    "url": "https://www.awin1.com/pclick.php?p=44425547815&a=3126086&m=24784",
    "type": "produkt",
    "date": "2026-11-28T14:39:50Z"
-  },
-  {
-   "brand": "iRobot",
-   "title": "Black Week-tilbud på Roomba og Combo-modeller",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_b9zxb5arpr4qujfkttzn/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:IROBOT%20NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Black%20Week%20p%C3%A5%20Roomba/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/b9zxb5arpr4qujfkttzn.jpg",
-   "url": "https://on.irobot.no/t/t?a=2055097048&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-28T11:15:28.443Z"
   },
   {
    "brand": "Dekk.eu",
@@ -126,24 +135,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-11-26T18:33:19.741Z"
-  },
-  {
-   "brand": "Kouture",
-   "title": "25% rabatt på alle kjoler",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOUTURE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:25%20%2525%20p%C3%A5%20alle%20kjoler/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/javxrim58z79uxoou5oi.jpg",
-   "url": "https://dot.kouture.no/t/t?a=1874789238&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-26T11:18:43.513Z"
-  },
-  {
-   "brand": "Lysterapi.no",
-   "title": "40% rabatt",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:40%20%2525%20p%C3%A5%20R%C3%B8dlys-Capsen/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/ygtu8y6gb0h95ifouqxe.jpg",
-   "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-26T11:18:43.513Z"
   }
  ]
 }
