@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:31:27Z",
+ "updated": "2026-12-01T06:55:02Z",
  "deals": [
   {
    "brand": "Lysterapi.no",
@@ -20,28 +20,10 @@
    "date": "2026-11-30T11:18:01.949Z"
   },
   {
-   "brand": "Fabel",
-   "title": "85 % rabatt på Familie, Duo og Standard i 2 måneder, fra 30 kr/mnd. Kode: kupp85. T.o.m. 30. november. Fornyes til ordinær pris etterpå.",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/video/upload/c_pad,b_blurred:400:15,w_1080,h_1350/du_5/q_auto/f_mp4/vc_h264/v1795815438/adirz3d09h4nxnjialky.mp4",
-   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-29T22:28:37.229Z"
-  },
-  {
-   "brand": "Småungene",
-   "title": "opptil 50 % på ull, så lenge lageret rekker. T.o.m. 30. november.",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/video/upload/c_pad,b_blurred:400:15,w_1080,h_1350/du_5/q_auto/f_mp4/vc_h264/v1795815444/eyydywvtrmizo0sdfo2f.mp4",
-   "url": "https://to.smaaungene.no/t/t?a=2057057213&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-29T22:28:37.229Z"
-  },
-  {
    "brand": "CURLI",
    "title": "opptil 50 % på hele nettsiden og gratis frakt hele november.",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/video/upload/c_pad,b_blurred:400:15,w_1080,h_1350/du_5/q_auto/f_mp4/vc_h264/v1795815455/pvzg8wnqsqm5vlmwahaa.mp4",
+   "image": "https://res.cloudinary.com/ds3xrvivm/video/upload/c_pad,b_blurred:400:15,w_1080,h_1350/du_5/q_auto/f_mp4/vc_h264/v1795815438/adirz3d09h4nxnjialky.mp4",
    "url": "https://in.curli.no/t/t?a=2031658456&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-11-29T22:28:37.229Z"
@@ -74,19 +56,10 @@
    "date": "2026-11-28T14:39:50Z"
   },
   {
-   "brand": "Dekk.eu",
-   "title": "10% rabatt på Continental- og Goodyear-dekk til de første 1000 kundene, 27.-30. november 2026",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FABEL/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:85%20%2525%20rabatt%20p%C3%A5%20lydb%C3%B8ker/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/hxmbaqi6scrvnhqxspfx.jpg",
-   "url": "https://pin.dekk.eu/t/t?a=1587728672&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-27T11:19:29.369Z"
-  },
-  {
    "brand": "Kost1",
    "title": "Spar opptil 90% på flere hundre utvalgte produkter i Black Friday-salget",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_wqkvqkyfudszfwqmcihp/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DEKK.EU/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:10%2525%20p%C3%A5%20Continental%20og%20Goodyear/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/wqkvqkyfudszfwqmcihp.jpg",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FABEL/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:85%20%2525%20rabatt%20p%C3%A5%20lydb%C3%B8ker/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/hxmbaqi6scrvnhqxspfx.jpg",
    "url": "https://go.adt284.net/t/t?a=2085431311&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-11-27T11:19:29.369Z"
@@ -95,7 +68,7 @@
    "brand": "SharkNinja",
    "title": "Spar opptil 40 % på utvalgte produkter i Black Friday-salget",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_nnuoa5ftkcxk0mwecjsy/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOST1/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2090%2525%20p%C3%A5%20kosttilskudd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/nnuoa5ftkcxk0mwecjsy.jpg",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_wqkvqkyfudszfwqmcihp/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DEKK.EU/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:10%2525%20p%C3%A5%20Continental%20og%20Goodyear/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/wqkvqkyfudszfwqmcihp.jpg",
    "url": "https://www.awin1.com/cread.php?awinmid=81671&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-11-27T11:19:29.369Z"
@@ -104,7 +77,7 @@
    "brand": "Dr. Stine",
    "title": "20% rabatt",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_gpcpixvqlpiaiqjunbiz/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2040%20%2525%20Black%20Friday/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/gpcpixvqlpiaiqjunbiz.jpg",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_nnuoa5ftkcxk0mwecjsy/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOST1/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2090%2525%20p%C3%A5%20kosttilskudd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/nnuoa5ftkcxk0mwecjsy.jpg",
    "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-11-27T11:19:29.369Z"
@@ -113,28 +86,10 @@
    "brand": "Stille",
    "title": "50% rabatt på alt",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_dqq7hpgax64yyswdbe8y/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SM%C3%85UNGENE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2050%20%2525%20p%C3%A5%20ull/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/dqq7hpgax64yyswdbe8y.jpg",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_gpcpixvqlpiaiqjunbiz/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2040%20%2525%20Black%20Friday/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/gpcpixvqlpiaiqjunbiz.jpg",
    "url": "https://ion.stille.no/t/t?a=2031062571&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-11-27T11:19:29.369Z"
-  },
-  {
-   "brand": "Sofas and More",
-   "title": "opptil 70 % rabatt på Black Friday",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SOFAS%20AND%20MORE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2070%20%2525%20p%C3%A5%20sofaer/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/k8j6fustf5ltvp76v3a1.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=116085&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-11-26T18:33:19.741Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "spar 4 500 kr (48%) på V12s Detect Slim Submarine, ekstra 100 kr med kode BF-100EXTRA, opptil 6 400 kr rabatt på Black Friday",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%206%20400%20kr%20rabatt/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/fz4jxg2v78o6xfj3ymez.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-11-26T18:33:19.741Z"
   }
  ]
 }
