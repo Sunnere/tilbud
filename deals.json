@@ -1,21 +1,39 @@
 {
- "updated": "2026-12-02T05:49:25Z",
+ "updated": "2026-12-03T07:29:29Z",
  "deals": [
+  {
+   "brand": "Sofas and More",
+   "title": "Opptil 60% rabatt - Vinterfint hjemme",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SOFAS%20AND%20MORE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2060%2525%20p%C3%A5%20sofaer/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/noyn9eixxvsmylor6ayn.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=116085&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-02T11:18:52.695Z"
+  },
+  {
+   "brand": "iRobot",
+   "title": "Spar opptil 50 % på utvalgte Roomba-roboter",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_mv6kekyvpmjcazsaiobi/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:IROBOT%20NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2050%20%2525%20p%C3%A5%20Roomba/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/mv6kekyvpmjcazsaiobi.jpg",
+   "url": "https://on.irobot.no/t/t?a=2055097048&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-02T11:18:52.695Z"
+  },
+  {
+   "brand": "Småungene",
+   "title": "30% på utvalgt ull fra Hust and Claire, kun i dag",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SM%C3%85UNGENE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:30%2525%20p%C3%A5%20ull%20til%20barn/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/vpzmrj8hpanxizvrrbmf.jpg",
+   "url": "https://to.smaaungene.no/t/t?a=2057057213&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-02T11:18:52.695Z"
+  },
   {
    "brand": "Lysterapi.no",
    "title": "40 % på alt, opptil 50 % ved kjøp av 3 eller flere - Black Week",
    "text": "",
    "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2050%20%2525%20Black%20Week/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/kxpddyftv6wlzrbqessc.jpg",
    "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-11-30T11:18:01.949Z"
-  },
-  {
-   "brand": "iRobot",
-   "title": "Opptil 46% på utvalgte Roomba-roboter, siste dag",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_fjrhkruyhdkq3nk6mwf5/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:IROBOT%20NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2046%2525%20p%C3%A5%20Roomba/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/fjrhkruyhdkq3nk6mwf5.jpg",
-   "url": "https://on.irobot.no/t/t?a=2055097048&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-11-30T11:18:01.949Z"
   },
