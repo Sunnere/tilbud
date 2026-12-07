@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:32:07Z",
+ "updated": "2026-12-07T15:28:09Z",
  "deals": [
   {
    "brand": "Dr. Stine",
@@ -63,15 +63,6 @@
    "url": "https://to.smaaungene.no/t/t?a=2057057213&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-05T11:17:01.556Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "Opptil 6400 kr rabatt + ekstra 5% med kode DYSON5EXTRA, gyldig til søndag",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:5%2525%20ekstra%20p%C3%A5%20Cyber%20Week/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/bpodc9ulnphbtcr0mbbf.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-03T11:16:47.847Z"
   }
  ]
 }
