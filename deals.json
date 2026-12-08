@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-08T05:04:09Z",
+ "updated": "2026-12-08T18:33:21Z",
  "deals": [
+  {
+   "brand": "Dr. Stine",
+   "title": "Gratis Superfood med hver tredje ordre på abonnement",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_n9oupzl2ulj5jy2lwlm6/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Gratis%20Superfood%20p%C3%A5%20abonnement/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/n9oupzl2ulj5jy2lwlm6.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-08T18:30:29.327Z"
+  },
   {
    "brand": "Stille",
    "title": "50% rabatt på alt sengetøy + 30 dagers åpent kjøp",
@@ -18,15 +27,6 @@
    "url": "https://do.murlongcres.com/t/t?a=2030810009&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-07T18:32:02.553Z"
-  },
-  {
-   "brand": "Dr. Stine",
-   "title": "nylansering av superfood 30 ml i julegavesett",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_owtqdaqxhrlseupvdfin/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Ny%20julegave%20hudpleie/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/owtqdaqxhrlseupvdfin.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-06T18:30:19.069Z"
   },
   {
    "brand": "Lysterapi.no",
