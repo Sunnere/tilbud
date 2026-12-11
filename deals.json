@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-11T05:54:41Z",
+ "updated": "2026-12-11T23:35:57Z",
  "deals": [
+  {
+   "brand": "Dyson",
+   "title": "Spar opptil 4 200 kr på utvalgte modeller",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Spar%20opptil%204200%20kr/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/bnjjknijysz4motrtzha.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-11T18:31:54.652Z"
+  },
+  {
+   "brand": "Fabel",
+   "title": "fra 80 kr?",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_jhdn5r8pkzrot7b9kart/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Julegaver%20til%20hudpleien/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/jhdn5r8pkzrot7b9kart.jpg",
+   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-11T11:19:49.917Z"
+  },
+  {
+   "brand": "Dr. Stine",
+   "title": "Julegaveserie: Longevity Complex, Superfood julesett (ansiktsrens, nattkrem og serum) og Age-defying hand cream",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:BJ%C3%96RN%20BORG/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:3%20for%202%20p%C3%A5%20pyjamas/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/xvv33awpotau7jnefntn.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-11T11:19:49.917Z"
+  },
+  {
+   "brand": "Björn Borg",
+   "title": "3 for 2 på pyjamas",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_ut0kf5vizpytms54xqie/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:STILLE.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:50%20%2525%20p%C3%A5%20senget%C3%B8y/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/ut0kf5vizpytms54xqie.jpg",
+   "url": "https://to.bjornborg.com/t/t?a=1887444812&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-11T11:19:49.917Z"
+  },
+  {
+   "brand": "Stille",
+   "title": "50% rabatt - Julesalg (fra 1280 kr til 640 kr)",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FABEL/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:60%2525%20p%C3%A5%20lydb%C3%B8ker%20i%202%20mnd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/tg9bn0rgzj27z1j6mpi2.jpg",
+   "url": "https://ion.stille.no/t/t?a=2031062571&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-11T11:19:49.917Z"
+  },
   {
    "brand": "Kost1",
    "title": "Opptil 70% rabatt på populære 3-packs under julesalget",
@@ -11,19 +56,10 @@
    "date": "2026-12-10T18:30:38.603Z"
   },
   {
-   "brand": "Stille",
-   "title": "50% rabatt på alt sengetøy (cashback)",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_aqevuumvykv2gnylz80f/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:STILLE.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:50%2525%20p%C3%A5%20bambus%20senget%C3%B8y/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/aqevuumvykv2gnylz80f.jpg",
-   "url": "https://ion.stille.no/t/t?a=2031062571&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-09T18:30:42.425Z"
-  },
-  {
    "brand": "SharkNinja",
    "title": "Juletilbud med opptil ca. 42% rabatt, bl.a. Ninja AutoBarista kaffemaskin fra 10499 til 5999 kr",
    "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_nnmuxiyrsadk1t4rsk4k/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Juletilbud%20opptil%2042%2525%20rabatt/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/nnmuxiyrsadk1t4rsk4k.jpg",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_aqevuumvykv2gnylz80f/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:STILLE.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:50%2525%20p%C3%A5%20bambus%20senget%C3%B8y/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/aqevuumvykv2gnylz80f.jpg",
    "url": "https://www.awin1.com/cread.php?awinmid=81671&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-12-09T18:30:42.425Z"
@@ -45,24 +81,6 @@
    "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-09T11:18:51.098Z"
-  },
-  {
-   "brand": "Dr. Stine",
-   "title": "Gratis Superfood med hver tredje ordre på abonnement",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_n9oupzl2ulj5jy2lwlm6/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Gratis%20Superfood%20p%C3%A5%20abonnement/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/n9oupzl2ulj5jy2lwlm6.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-08T18:30:29.327Z"
-  },
-  {
-   "brand": "Murlong Cres",
-   "title": "nye limited edition topper og korsett på lager, julebord- og festklart",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_tl7xpmtge0dldam2fnej/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:STILLE.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:50%20%2525%20p%C3%A5%20senget%C3%B8y/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/tl7xpmtge0dldam2fnej.jpg",
-   "url": "https://do.murlongcres.com/t/t?a=2030810009&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-07T18:32:02.553Z"
   },
   {
    "brand": "Dyson",
