@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-14T14:13:11Z",
+ "updated": "2026-12-15T11:31:32Z",
  "deals": [
+  {
+   "brand": "Kinogavekort.no",
+   "title": "Perfekt julegave, kinogavekort til siste liten",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KINOGAVEKORT.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Kinogavekort%20til%20jul/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/grhirwhajurfmjazfoot.jpg",
+   "url": "https://id.kinogavekort.no/t/t?a=1517232100&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-15T11:17:05.672Z"
+  },
   {
    "brand": "Dr. Stine",
    "title": "Julegaveeske med hudpleieprodukter, 20 aktive ingredienser",
@@ -90,24 +99,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-12-11T18:31:54.652Z"
-  },
-  {
-   "brand": "Fabel",
-   "title": "fra 80 kr?",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_jhdn5r8pkzrot7b9kart/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Julegaver%20til%20hudpleien/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/jhdn5r8pkzrot7b9kart.jpg",
-   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-11T11:19:49.917Z"
-  },
-  {
-   "brand": "Björn Borg",
-   "title": "3 for 2 på pyjamas",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:BJ%C3%96RN%20BORG/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:3%20for%202%20p%C3%A5%20pyjamas/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/xvv33awpotau7jnefntn.jpg",
-   "url": "https://to.bjornborg.com/t/t?a=1887444812&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-11T11:19:49.917Z"
   }
  ]
 }
