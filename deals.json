@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T17:17:09Z",
+ "updated": "2026-12-17T00:08:13Z",
  "deals": [
+  {
+   "brand": "Dr. Stine",
+   "title": "Spar 410 kr sammenlignet med to tuber à 50 ml",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FOTOKNUDSEN/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:30%20%2525%20p%C3%A5%20fotoprodukter/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/etbsymlbsen1t9cqci6j.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-16T18:32:29.225Z"
+  },
   {
    "brand": "Lysterapi.no",
    "title": "30 % rabatt, 3 699 kr i stedet for 5 299 kr",
@@ -18,15 +27,6 @@
    "url": "https://id.kinogavekort.no/t/t?a=1517232100&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-15T11:17:05.672Z"
-  },
-  {
-   "brand": "Dr. Stine",
-   "title": "Julegaveeske med hudpleieprodukter, 20 aktive ingredienser",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_sdgliyabe8vg8o6adchg/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Julegave%20hudpleie/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/sdgliyabe8vg8o6adchg.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-14T11:15:40.724Z"
   },
   {
    "brand": "Stille",
