@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-17T13:11:03Z",
+ "updated": "2026-12-17T19:02:30Z",
  "deals": [
+  {
+   "brand": "Murlong Cres",
+   "title": "begrenset antall kjoler sendes 20-22 desember, resten produseres og sendes 10-15 februar",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_pttipneeci0vnufyqte9/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:MURLONG%20CRES/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Elsa%20er%20tilbake%20i%2024%20timer/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/pttipneeci0vnufyqte9.jpg",
+   "url": "https://do.murlongcres.com/t/t?a=2030810009&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-17T18:30:33.082Z"
+  },
   {
    "brand": "Dr. Stine",
    "title": "Spar 410 kr sammenlignet med to tuber à 50 ml",
@@ -27,15 +36,6 @@
    "url": "https://id.kinogavekort.no/t/t?a=1517232100&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-15T11:17:05.672Z"
-  },
-  {
-   "brand": "Stille",
-   "title": "i dag!",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_iuwbhxmoytwpq2hibyfd/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SCANDIC/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Julefrokost%20hos%20Scandic/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/iuwbhxmoytwpq2hibyfd.jpg",
-   "url": "https://ion.stille.no/t/t?a=2031062571&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-13T18:32:05.962Z"
   },
   {
    "brand": "Dyson",
