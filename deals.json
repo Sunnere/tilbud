@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T12:50:59Z",
+ "updated": "2026-12-18T18:57:19Z",
  "deals": [
+  {
+   "brand": "Småungene",
+   "title": "opptil 70% rabatt på juleklær, levering før jul med Porterbuddy",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SM%C3%85UNGENE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2070%2525%20p%C3%A5%20julekl%C3%A6r/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/zugi3te6tsl88hon5vad.jpg",
+   "url": "https://to.smaaungene.no/t/t?a=2057057213&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-18T18:33:55.563Z"
+  },
+  {
+   "brand": "Lysterapi.no",
+   "title": "opptil 30-45% rabatt på julesalget, siste dag",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2045%20%2525%20rabatt%20i%20dag/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/rhbqlpw1gumrx3hpvaij.jpg",
+   "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-18T18:33:55.563Z"
+  },
   {
    "brand": "Dyson",
    "title": "330 kr ekstra rabatt på hele sortimentet med kode WKND-330-OFF, kun fredag til søndag",
@@ -27,15 +45,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-12-16T18:32:29.225Z"
-  },
-  {
-   "brand": "Lysterapi.no",
-   "title": "30 % rabatt, 3 699 kr i stedet for 5 299 kr",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:30%20%2525%20p%C3%A5%20R%C3%B8dlys-Capsen/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/e3bycuv8fkihcqscsmlj.jpg",
-   "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-16T11:17:12.259Z"
   },
   {
    "brand": "Kinogavekort.no",
