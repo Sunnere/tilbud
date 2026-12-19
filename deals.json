@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T05:17:09Z",
+ "updated": "2026-12-19T12:15:10Z",
  "deals": [
+  {
+   "brand": "SharkNinja",
+   "title": "ekstra 15 % rabatt på alt (unntatt enkelte varer) med kode EXTRA15, til og med mandag",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_xrsgefhok4c3epc7dq64/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:15%20%2525%20ekstra%20p%C3%A5%20alt/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/xrsgefhok4c3epc7dq64.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=81671&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-19T11:15:19.130Z"
+  },
+  {
+   "brand": "Dyson",
+   "title": "-48 % på V12s Detect Slim",
+   "text": "Nå 4 799 kr · før 9 299 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-48%20%2525%20p%C3%A5%20V12s%20Detect%20Slim/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%204%20799%20kr%20%C2%B7%20f%C3%B8r%209%20299%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/tn2zwwb2obhsex0k1rul.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=46500469326&a=3126086&m=25181",
+   "type": "produkt",
+   "date": "2026-12-19T11:09:47Z"
+  },
+  {
+   "brand": "Dyson",
+   "title": "-48 % på Cyclone V10 trådløs",
+   "text": "Nå 3 299 kr · før 6 399 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-48%20%2525%20p%C3%A5%20Cyclone%20V10%20tr%C3%A5dl%C3%B8s/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%203%20299%20kr%20%C2%B7%20f%C3%B8r%206%20399%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/cleumqdhi0w2i5vpzb1k.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=46307543527&a=3126086&m=25181",
+   "type": "produkt",
+   "date": "2026-12-19T11:09:47Z"
+  },
+  {
+   "brand": "Acer",
+   "title": "-42 % på Predator Cestus 335-mus",
+   "text": "Nå 549 kr · før 949 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:ACER/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-42%20%2525%20p%C3%A5%20Predator%20Cestus%20335-mus/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%20549%20kr%20%C2%B7%20f%C3%B8r%20949%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/zisguzhilhcdgjagw3gu.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=31533320683&a=3126086&m=24784",
+   "type": "produkt",
+   "date": "2026-12-19T11:09:47Z"
+  },
   {
    "brand": "Småungene",
    "title": "opptil 70% rabatt på juleklær, levering før jul med Porterbuddy",
@@ -45,42 +81,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-12-16T18:32:29.225Z"
-  },
-  {
-   "brand": "Kinogavekort.no",
-   "title": "Perfekt julegave, kinogavekort til siste liten",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KINOGAVEKORT.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Kinogavekort%20til%20jul/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/grhirwhajurfmjazfoot.jpg",
-   "url": "https://id.kinogavekort.no/t/t?a=1517232100&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-15T11:17:05.672Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "-49 % på V12s Detect Slim",
-   "text": "Nå 4 299 kr · før 8 499 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-49%20%2525%20p%C3%A5%20V12s%20Detect%20Slim/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%204%20299%20kr%20%C2%B7%20f%C3%B8r%208%20499%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/wpzurmzqdpeabtfvcceb.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=42685028275&a=3126086&m=25181",
-   "type": "produkt",
-   "date": "2026-12-12T21:10:53Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "-48 % på Spot+Scrub Ai",
-   "text": "Nå 6 999 kr · før 13 399 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-48%20%2525%20p%C3%A5%20Spot%2BScrub%20Ai/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%206%20999%20kr%20%C2%B7%20f%C3%B8r%2013%20399%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/pfwctr7anzuzlfrfnjar.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=44181528249&a=3126086&m=25181",
-   "type": "produkt",
-   "date": "2026-12-12T21:10:53Z"
-  },
-  {
-   "brand": "Acer",
-   "title": "-42 % på Business-ryggsekk 15.6''",
-   "text": "Nå 549 kr · før 949 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:ACER/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-42%20%2525%20p%C3%A5%20Business-ryggsekk%2015.6%27%27/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%20549%20kr%20%C2%B7%20f%C3%B8r%20949%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/ayhontezoowvnj4ewfds.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=45948361350&a=3126086&m=24784",
-   "type": "produkt",
-   "date": "2026-12-12T21:10:53Z"
   }
  ]
 }
