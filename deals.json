@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-20T14:39:16Z",
+ "updated": "2026-12-20T20:07:00Z",
  "deals": [
+  {
+   "brand": "Fabel",
+   "title": "60 % rabatt i 2 måneder",
+   "text": "",
+   "image": "https://media.zernio.com/media/1797791448702_e8de51d005fae04a_bonusshop-ai.jpg",
+   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-20T18:31:26.740Z"
+  },
+  {
+   "brand": "Fiskeonline",
+   "title": "139 kr i stedet for 190 kr",
+   "text": "",
+   "image": "https://media.zernio.com/media/1797791483360_916d63ca5a732faa_bonusshop-ai.jpg",
+   "url": "https://do.fiskeonline.com/t/t?a=1954034787&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-20T18:31:26.740Z"
+  },
   {
    "brand": "SharkNinja",
    "title": "ekstra 15 % rabatt på alt (unntatt enkelte varer) med kode EXTRA15, til og med mandag",
@@ -72,15 +90,6 @@
    "url": "https://do.murlongcres.com/t/t?a=2030810009&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-17T18:30:33.082Z"
-  },
-  {
-   "brand": "Dr. Stine",
-   "title": "Spar 410 kr sammenlignet med to tuber à 50 ml",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FOTOKNUDSEN/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:30%20%2525%20p%C3%A5%20fotoprodukter/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/etbsymlbsen1t9cqci6j.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-16T18:32:29.225Z"
   }
  ]
 }
