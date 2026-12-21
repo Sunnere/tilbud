@@ -32,14 +32,81 @@ h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);
 <h2>🛍️ Alle butikker</h2><input id="q" placeholder="Søk etter butikk …" autocomplete="off"><div class="list" id="list"></div>
 <p class="note">Reklame: lenkene er affiliatelenker – BonusShop kan få provisjon når du handler.<br>Prisene og tilbudene kan endre seg. Vil du ha cashback? Handle via <a href="https://bonusshop.no">bonusshop.no</a>.</p>
 <script>
+(()=>{
+ if(window.bsMeasure)return;
+ const shop=true,site=shop?'shop':'varsel';
+ const channels='facebook instagram threads tiktok google bing snapchat pinterest linkedin youtube email bonusvarsel bonusshop direct other qa'.split(' ');
+ const disabled=navigator.globalPrivacyControl||navigator.doNotTrack==='1'||navigator.doNotTrack==='yes';
+ let source=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
+ source=({fb:'facebook',ig:'instagram',mail:'email',gmail:'email',nyhetsbrev:'email',tt:'tiktok'})[source]||source;
+ if(!source){
+   let h='';try{h=new URL(document.referrer).hostname}catch{}
+   source=!h?'direct':channels.slice(0,-3).find(c=>h===c+'.com'||h.endsWith('.'+c+'.com')||h===c+'.no'||h.endsWith('.'+c+'.no')||h===c+'.net'||h.endsWith('.'+c+'.net'))||'other';
+ }
+ if(!channels.includes(source))source='other';
+ const root='projects/marketplace-app-f5152/databases/(default)/documents';
+ function send(kind,item){
+   if(disabled)return;
+   try{
+     const id=crypto.randomUUID().replaceAll('-','');
+     const fields=Object.fromEntries(Object.entries({source,site,kind,item}).map(([k,stringValue])=>[k,{stringValue}]));
+     const writes=[{update:{name:root+'/shop_metrics/'+id,fields},currentDocument:{exists:false},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}];
+     fetch('https://firestore.googleapis.com/v1/'+root+':commit',{method:'POST',body:JSON.stringify({writes}),headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});
+   }catch{}
+ }
+ function key(id){
+   let a=5381,b=0;
+   for(const c of String(id)){a=Math.imul(a,33)^c.charCodeAt(0);b=Math.imul(b,31)+c.charCodeAt(0)|0}
+   return 'p'+(a>>>0).toString(36)+'x'+(b>>>0).toString(36)
+ }
+ function affiliate(raw,uid,item){
+   try{
+     const u=new URL(raw),aw=/(^|\.)(awin1|zenaps)\.com$/.test(u.hostname);
+     if(!aw&&u.pathname!='/t/t')return raw;
+     const name=aw?'clickref':'epi',params=[];
+     if(uid&&!u.searchParams.has(name))params.push(name+'='+encodeURIComponent(uid));
+     if(!disabled&&item&&!u.searchParams.has(name+'2'))params.push(name+'2=bs1_'+source+'_'+item);
+     if(!params.length)return raw;
+     const i=raw.indexOf('?');
+     return i<0?raw+'?'+params.join('&'):raw.slice(0,i+1)+params.join('&')+'&'+raw.slice(i+1);
+   }catch{return raw}
+ }
+ window.bsMeasure={affiliate,key};
+ if(disabled)return;
+ let viewed=false;
+ function view(){if(!viewed&&document.visibilityState==='visible'){viewed=true;send('view','page')}}
+ view();document.addEventListener('visibilitychange',view);
+ function track(e){
+   if(!e.isTrusted||e.button>1||e.defaultPrevented)return;
+   const a=e.target.closest?.('a[href]');if(!a||(a.dataset.end&&Date.now()>=Date.parse(a.dataset.end)))return;
+   view();if(!viewed)return;
+   if(a.dataset.item&&a.matches('a[data-item]'))send('product',a.dataset.item);
+   else if(a.hostname==='apps.apple.com')send('app','iphone');
+   else if(a.hostname==='buy.stripe.com')send('checkout',plans[a.pathname.slice(1)]||'stripe');
+   else if(shop&&a.hostname.endsWith('bonusvarsel.no'))send('cross','bonusvarsel');
+   else if(!shop&&a.hostname==='bonusshop.no')send('cross','bonusshop');
+ }
+ for(const name of ['click','auxclick'])document.addEventListener(name,track,true);
+})();
+</script>
+<script>
+function measureOffers(container, rows){
+ container.querySelectorAll('a[rel~="sponsored"]').forEach((a,i)=>{
+  const x=rows[i];if(!x||!window.bsMeasure)return;
+  const item=bsMeasure.key(x.name?'store:'+x.name:'deal:'+x.brand+'|'+x.title);
+  a.dataset.item=item;a.href=bsMeasure.affiliate(x.url,null,item);
+ });
+}
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 Promise.all([fetch("deals.json?"+Date.now()).then(r=>r.json()),fetch("brands.json").then(r=>r.json())]).then(([d,b])=>{
  const el=document.getElementById("deals");
  el.innerHTML=(d.deals||[]).map(x=>`<div class="card">${x.image?`<img loading="lazy" src="${esc(x.image)}" alt="${esc(x.brand)}">`:""}<div class="b"><div class="brand">${esc(x.brand)}</div><div class="title">${esc(x.title)}</div>${x.text?`<div class="sub">${esc(x.text)}</div>`:""}<a class="btn" href="${esc(x.url)}" rel="sponsored noopener" target="_blank">Til butikken →</a></div></div>`).join("")||'<p class="sub">Ingen nye kampanjer akkurat nå – se alle butikker under.</p>';
- const fly=b.find(x=>x.name.toLowerCase().startsWith("flyhjelp"));if(fly)document.getElementById("flylink").href=fly.url;
+ measureOffers(el,d.deals||[]);
+ const fly=b.find(x=>x.name.toLowerCase().startsWith("flyhjelp"));if(fly)document.getElementById("flylink").href=fly.url;if(fly)measureOffers(document.getElementById('flylink').parentNode,[fly]);
  const list=document.getElementById("list"),q=document.getElementById("q");
- const draw=()=>{const t=q.value.toLowerCase();list.innerHTML=b.filter(x=>x.name.toLowerCase().includes(t)).map(x=>`<a href="${esc(x.url)}" rel="sponsored noopener" target="_blank">${esc(x.name)}<span>→</span></a>`).join("")};
+ const draw=()=>{const t=q.value.toLowerCase();list.innerHTML=b.filter(x=>x.name.toLowerCase().includes(t)).map(x=>`<a href="${esc(x.url)}" rel="sponsored noopener" target="_blank">${esc(x.name)}<span>→</span></a>`).join("");measureOffers(list,b.filter(x=>x.name.toLowerCase().includes(t)))};
  q.oninput=draw;draw();
 }).catch(()=>{document.getElementById("deals").innerHTML='<p class="sub">Kunne ikke laste tilbud.</p>'});
 </script>
 </body></html>
+
