@@ -4,7 +4,7 @@ import json, os, re, urllib.request, datetime
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 KEY = os.environ.get("ZERNIO_KEY", "").strip()
-AWIN_JSON = "https://raw.githubusercontent.com/Sunnere/bonusvarsel/local-stable-baseline/data/awin-deals.json"
+AWIN_JSON = os.path.join(ROOT, "data", "awin-deals.json")
 MAX_AGE_DAYS = 3
 MND = {"januar":1,"februar":2,"mars":3,"april":4,"mai":5,"juni":6,"juli":7,"august":8,
        "september":9,"oktober":10,"november":11,"desember":12}
@@ -48,7 +48,7 @@ def main():
 
     # 1) Ukens deal (produktlenker)
     try:
-        aw = get(AWIN_JSON)
+        aw = json.load(open(AWIN_JSON))
         for d in aw.get("deals", []):
             if re.search(r"no_selection|placeholder|noimage", d.get("image", ""), re.I):
                 continue
@@ -72,7 +72,7 @@ def main():
             if (now - created).days > MAX_AGE_DAYS:
                 continue
             content = p.get("content") or ""
-            if content.startswith("Reklame"):
+            if (content.splitlines() or [""])[0].strip() == "Reklame":
                 continue  # Ukens deal er allerede med som produkter
             imgs = [m["url"] for m in p.get("mediaItems", []) if "flyhjelp" not in m["url"]]
             lines = [l.strip() for l in content.splitlines() if " – " in l or " - " in l]
