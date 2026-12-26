@@ -6,7 +6,18 @@ import re
 import csv, gzip, io, json, os, sys, urllib.error, urllib.parse, urllib.request, datetime
 
 PUBLISHER = "3126086"
-KEY = os.environ.get("AWIN_FEED_KEY", "").strip().strip("/")
+
+
+def finn_nokkel(verdi):
+    """Godta både selve nøkkelen og hele feedList-adressen fra Awin."""
+    verdi = verdi.strip().strip("/")
+    treff = re.search(r"/publisher/\d+/([^/\s]+)", verdi) or re.search(r"/apikey/([^/\s]+)", verdi)
+    return treff.group(1) if treff else verdi
+
+
+KEY = finn_nokkel(os.environ.get("AWIN_FEED_KEY", ""))
+if KEY and os.environ.get("GITHUB_ACTIONS"):
+    print(f"::add-mask::{KEY}")  # GitHub skjuler bare hele hemmeligheten, ikke en del av den
 # Annonsører som står på bonusshop.no (advertiserId -> visningsnavn)
 ADVERTISERS = {
     "25181": "Dyson",
