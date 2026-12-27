@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T13:23:52Z",
+ "updated": "2026-12-27T18:53:23Z",
  "deals": [
+  {
+   "brand": "Dr. Stine",
+   "title": "prisvinnende nattkrem, kåret til Taras leserpris 2026 for 3. gang",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_u2g8z2ekv5ciadgnd22r/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Prisvinnende%20nattkrem/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/u2g8z2ekv5ciadgnd22r.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-27T18:30:36.794Z"
+  },
   {
    "brand": "Kost1",
    "title": "spar opptil 70% på bestselgere, flere som 3-pack",
@@ -54,15 +63,6 @@
    "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-26T18:30:25.049Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "330 kr ekstra rabatt med kode WKND-330-OFF, gjelder 25.-27. desember",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:330%20kr%20rabatt%20p%C3%A5%20Dyson/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/n3dymkqm7dzsernn1fzj.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=25181&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-23T18:32:00.842Z"
   }
  ]
 }
