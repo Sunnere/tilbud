@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-30T11:55:10Z",
+ "updated": "2026-12-30T19:36:11Z",
  "deals": [
+  {
+   "brand": "SharkNinja",
+   "title": "25 % rabatt på alt med kode EXTRA25, kun 30.12",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:25%20%2525%20p%C3%A5%20alt%20i%20dag/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/l6zzms6pkt0vypjqksx6.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=81671&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-30T18:33:44.651Z"
+  },
+  {
+   "brand": "Fabel",
+   "title": "60 % rabatt i 2 måneder, cashback hos BonusShop",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_wzyo6pkkijdjfigg8e0d/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:FABEL/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Lydb%C3%B8ker%2060%20%2525%20i%202%20mnd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/wzyo6pkkijdjfigg8e0d.jpg",
+   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
+   "type": "kampanje",
+   "date": "2026-12-30T18:33:44.651Z"
+  },
+  {
+   "brand": "Dr. Stine",
+   "title": "årsoppsummering med prisvinnende produkter",
+   "text": "",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_jftsxof1kr6mmncqgkno/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Prisvinnende%20hudpleie/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/jftsxof1kr6mmncqgkno.jpg",
+   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
+   "type": "kampanje",
+   "date": "2026-12-30T18:33:44.651Z"
+  },
   {
    "brand": "Lysterapi.no",
    "title": "30% rabatt + 500 kr ekstra avslag for de 10 første med kode LANSERINGEN",
@@ -8,7 +35,7 @@
    "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_uasgnbjp37ig5dizhlcm/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:LYSTERAPI.NO/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2040%2525%20p%C3%A5%20R%C3%B8dlysteppe/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/uasgnbjp37ig5dizhlcm.jpg",
    "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
    "type": "kampanje",
-   "date": "2026-12-30T11:15:37.140Z"
+   "date": "2026-12-30T12:00:18.189Z"
   },
   {
    "brand": "Kost1",
@@ -17,7 +44,7 @@
    "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_sblpf9tkpwztwresfosn/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOST1/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2070%2525%20p%C3%A5%20kosttilskudd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/sblpf9tkpwztwresfosn.jpg",
    "url": "https://go.adt284.net/t/t?a=2085431311&as=2074526845&t=2&tk=1",
    "type": "kampanje",
-   "date": "2026-12-30T11:15:37.140Z"
+   "date": "2026-12-30T12:00:18.189Z"
   },
   {
    "brand": "Stille",
@@ -36,33 +63,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=24784&awinaffid=3126086",
    "type": "kampanje",
    "date": "2026-12-29T19:41:21.905Z"
-  },
-  {
-   "brand": "SharkNinja",
-   "title": "20% rabatt med kode NEWYEAR",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SCANDIC/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2025%2525%20p%C3%A5%20hotellopphold/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/caltujxyfaxkvyhydezv.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=81671&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-28T19:37:50.069Z"
-  },
-  {
-   "brand": "Fabel",
-   "title": "60 % rabatt i 2 måneder, fra 80 kr (cashback hos BonusShop)",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,h_1080,w_1080/e_gradient_fade,y_0.42,b_rgb:0B1A30/e_gradient_fade,y_-0.22,b_rgb:0B1A30/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:SHARKNINJA/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:20%20%2525%20p%C3%A5%20alt%20hos%20SharkNinja/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/j8yilwogsdwxn1y8i5g7.jpg",
-   "url": "https://in.fabel.no/t/t?a=1550298256&as=2074526845&t=2&tk=1",
-   "type": "kampanje",
-   "date": "2026-12-28T19:37:50.069Z"
-  },
-  {
-   "brand": "Dr. Stine",
-   "title": "prisvinnende nattkrem, kåret til Taras leserpris 2026 for 3. gang",
-   "text": "",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_u2g8z2ekv5ciadgnd22r/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DR.%20STINE/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Prisvinnende%20nattkrem/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20Se%20tilbudet%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/u2g8z2ekv5ciadgnd22r.jpg",
-   "url": "https://www.awin1.com/cread.php?awinmid=125850&awinaffid=3126086",
-   "type": "kampanje",
-   "date": "2026-12-27T18:30:36.794Z"
   },
   {
    "brand": "Dyson",
