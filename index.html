@@ -44,6 +44,10 @@ h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);
    source=!h?'direct':channels.slice(0,-3).find(c=>h===c+'.com'||h.endsWith('.'+c+'.com')||h===c+'.no'||h.endsWith('.'+c+'.no')||h===c+'.net'||h.endsWith('.'+c+'.net'))||'other';
  }
  if(!channels.includes(source))source='other';
+ const tag=new URLSearchParams(location.search).get('utm_content')||'';
+ const slot=/^([mu])([vs])([fitpyxl])([a-z0-9]{2})(1[789]\d{11}|2\d{12})$/.exec(tag);
+ const automatic=slot&&({f:'facebook',i:'instagram',t:'threads',p:'pinterest',y:'youtube',x:'tiktok',l:'linkedin'})[slot[3]]===source&&slot[2]===(shop?'s':'v')&&Number(slot[5])<=Date.now()+86400000?tag:null;
+ const ad=disabled?null:automatic;
  const root='projects/marketplace-app-f5152/databases/(default)/documents';
  function send(kind,item){
    if(disabled)return;
@@ -65,7 +69,7 @@ h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);
      if(!aw&&u.pathname!='/t/t')return raw;
      const name=aw?'clickref':'epi',params=[];
      if(uid&&!u.searchParams.has(name))params.push(name+'='+encodeURIComponent(uid));
-     if(!disabled&&item&&!u.searchParams.has(name+'2'))params.push(name+'2=bs1_'+source+'_'+item);
+     if(!disabled&&item&&!u.searchParams.has(name+'2'))params.push(name+'2=bs1_'+source+'_'+item+(ad?'_'+ad:''));
      if(!params.length)return raw;
      const i=raw.indexOf('?');
      return i<0?raw+'?'+params.join('&'):raw.slice(0,i+1)+params.join('&')+'&'+raw.slice(i+1);
