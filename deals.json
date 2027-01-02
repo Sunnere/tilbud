@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:26:41Z",
+ "updated": "2027-01-02T15:22:12Z",
  "deals": [
   {
    "brand": "Kost1",
@@ -8,7 +8,34 @@
    "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_fill,g_auto,w_1080,h_1080/e_blur:2000/e_brightness:-55/l_zhbjt7pcexk9c6kq1znw/c_fit,w_1000,h_660/r_28/e_shadow:60,x_0,y_12/fl_layer_apply,g_south,y_120/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:KOST1/fl_layer_apply,g_north_west,x_64,y_62/co_white,c_fit,w_950,l_text:Montserrat_80_bold_line_spacing_-14:Opptil%2070%2525%20p%C3%A5%20kosttilskudd/fl_layer_apply,g_north_west,x_60,y_122/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_36_bold:%20%20%20%20%2B%20cashback%20via%20bonusshop.no%20%20%20%20/fl_layer_apply,g_south,y_42/f_jpg/q_auto/zhbjt7pcexk9c6kq1znw.jpg",
    "url": "https://go.adt284.net/t/t?a=2085431311&as=2074526845&t=2&tk=1",
    "type": "kampanje",
-   "date": "2027-01-01T18:30:18.801Z"
+   "date": "2027-01-02T12:00:12.138Z"
+  },
+  {
+   "brand": "Dyson",
+   "title": "-48 % på Spot+Scrub Ai",
+   "text": "Nå 6 999 kr · før 13 399 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-48%20%2525%20p%C3%A5%20Spot%2BScrub%20Ai/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%206%20999%20kr%20%C2%B7%20f%C3%B8r%2013%20399%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/hyjtt5qekabzzm22rrve.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=44181528249&a=3126086&m=25181",
+   "type": "produkt",
+   "date": "2027-01-02T07:55:44Z"
+  },
+  {
+   "brand": "Dyson",
+   "title": "-46 % på Cyclone V10 Submarine",
+   "text": "Nå 3 490 kr · før 6 499 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-46%20%2525%20p%C3%A5%20Cyclone%20V10%20Submarine/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%203%20490%20kr%20%C2%B7%20f%C3%B8r%206%20499%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/nfifzm09x9byjovlin9q.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=43001695564&a=3126086&m=25181",
+   "type": "produkt",
+   "date": "2027-01-02T07:55:44Z"
+  },
+  {
+   "brand": "Acer",
+   "title": "-42 % på Business-ryggsekk 15.6''",
+   "text": "Nå 549 kr · før 949 kr",
+   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:ACER/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-42%20%2525%20p%C3%A5%20Business-ryggsekk%2015.6%27%27/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%20549%20kr%20%C2%B7%20f%C3%B8r%20949%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/oxu7xsuucjfpftqq92fc.jpg",
+   "url": "https://www.awin1.com/pclick.php?p=45948361350&a=3126086&m=24784",
+   "type": "produkt",
+   "date": "2027-01-02T07:55:44Z"
   },
   {
    "brand": "Stille",
@@ -54,33 +81,6 @@
    "url": "https://do.lysterapi.no/t/t?a=2019457240&as=2074526845&t=2&tk=1",
    "type": "kampanje",
    "date": "2026-12-30T12:00:18.189Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "-48 % på V12s Detect Slim",
-   "text": "Nå 4 799 kr · før 9 299 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-48%20%2525%20p%C3%A5%20V12s%20Detect%20Slim/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%204%20799%20kr%20%C2%B7%20f%C3%B8r%209%20299%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/bfima0jbld6dczqxyvxy.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=46500469326&a=3126086&m=25181",
-   "type": "produkt",
-   "date": "2026-12-27T09:24:23Z"
-  },
-  {
-   "brand": "Dyson",
-   "title": "-47 % på PencilVac Fluffycones",
-   "text": "Nå 2 990 kr · før 5 599 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:DYSON/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-47%20%2525%20p%C3%A5%20PencilVac%20Fluffycones/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%202%20990%20kr%20%C2%B7%20f%C3%B8r%205%20599%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/qzgfgx3ecmd1xwivceyp.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=43434881899&a=3126086&m=25181",
-   "type": "produkt",
-   "date": "2026-12-27T09:24:23Z"
-  },
-  {
-   "brand": "Acer",
-   "title": "-42 % på Predator Cestus 335-mus",
-   "text": "Nå 549 kr · før 949 kr",
-   "image": "https://res.cloudinary.com/ds3xrvivm/image/upload/c_pad,w_760,h_600,b_white/r_32/c_lpad,w_1080,h_900,g_south,b_rgb:0B1A30/c_lpad,w_1080,h_1080,g_north,b_rgb:0B1A30/co_rgb:D4AF37,l_text:Montserrat_40_bold_letter_spacing_8:ACER/fl_layer_apply,g_north_west,x_64,y_56/co_white,c_fit,w_950,l_text:Montserrat_72_bold_line_spacing_-12:-42%20%2525%20p%C3%A5%20Predator%20Cestus%20335-mus/fl_layer_apply,g_north_west,x_60,y_112/co_rgb:0B1A30,b_rgb:D4AF37,l_text:Montserrat_40_bold:%20%20%20%20N%C3%A5%20549%20kr%20%C2%B7%20f%C3%B8r%20949%20kr%20%20%20%20/fl_layer_apply,g_south,y_70/f_jpg/q_auto/jabmjljb5q9yjivov1wh.jpg",
-   "url": "https://www.awin1.com/pclick.php?p=31533320683&a=3126086&m=24784",
-   "type": "produkt",
-   "date": "2026-12-27T09:24:23Z"
   }
  ]
 }
